@@ -2,27 +2,27 @@
 class Bitsrun < Formula
   desc "Command-line tool and coding agent for private open-model APIs"
   homepage "https://bitsrun.com"
-  version "0.5.46"
+  version "0.5.47"
 
   on_macos do
     on_arm do
-      url "https://get.bitsrun.com/download/cli/0.5.46/bitsrun-darwin-arm64.gz"
-      sha256 "0259193842a8cb8695b3828e6d0bc8fa3cc346a3722b8d0bf2e6e5ac192a514e"
+      url "https://get.bitsrun.com/download/cli/0.5.47/bitsrun-darwin-arm64.gz"
+      sha256 "2f37cf93bce67eb36ad99e7c5e5c245c34175b51bdc0b5bc3fdfdc06abd399d3"
     end
     on_intel do
-      url "https://get.bitsrun.com/download/cli/0.5.46/bitsrun-darwin-x64.gz"
-      sha256 "7c5d1311e9eea09a749f017d0fe2120aa1e2866fc7716caab5fb36c6958bdb6a"
+      url "https://get.bitsrun.com/download/cli/0.5.47/bitsrun-darwin-x64.gz"
+      sha256 "972880f6e242bcb5570150920739909612cf33d65f9baa76baea38ff2fee29b5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://get.bitsrun.com/download/cli/0.5.46/bitsrun-linux-arm64.gz"
-      sha256 "c3705e4a24821920b8f6c51e1054699c98da6b1bedc0418fac2d05bee0d05bb5"
+      url "https://get.bitsrun.com/download/cli/0.5.47/bitsrun-linux-arm64.gz"
+      sha256 "87ba14ad571799c1b7f0e5f9c09194d79afdc329e1aceaff59045eee57eae572"
     end
     on_intel do
-      url "https://get.bitsrun.com/download/cli/0.5.46/bitsrun-linux-x64.gz"
-      sha256 "c70fde682fa90d56704ef64c11ff1843f82cac480df2bb3454a7d3e1defd1499"
+      url "https://get.bitsrun.com/download/cli/0.5.47/bitsrun-linux-x64.gz"
+      sha256 "3c3bae2c582df427f6a418941d4e55a23d634e41aec43ca22a3599ad896bb4a7"
     end
   end
 
